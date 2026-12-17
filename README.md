@@ -1,14 +1,6 @@
 # ✈️ Airline Tweet Sentiment Analyzer
 
 ### 🔴 Live app: **PASTE_YOUR_STREAMLIT_URL_HERE**
-### 🎥 Video: **PASTE_YOUR_VIDEO_LINK_HERE** (see the Video section)
-
-> NLP Practical Report 1 (PR 1) | Red & White Skill Education | Natural Language Processing
-> By **Het** (BCA, AI/ML)
-
-How do you teach a computer to tell if a customer is happy or angry? In this project I took about 14,600 real, messy tweets sent to US airlines and built a full NLP pipeline, from raw text all the way to a web app that anyone can open and try. I also compared **three different approaches** (my own rules, a ready-made tool and machine learning) to see which one really works best, and the answer was not what I expected at the start.
-
----
 
 ## 📦 Dataset
 **Twitter US Airline Sentiment** (originally from CrowdFlower / Figure Eight), taken from Kaggle:
