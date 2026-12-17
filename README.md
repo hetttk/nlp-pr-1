@@ -1,6 +1,6 @@
 # ✈️ Airline Tweet Sentiment Analyzer
 
-### 🔴 Live app: **PASTE_YOUR_STREAMLIT_URL_HERE**
+### 🔴 Live app: **(https://nlp-pr--1.streamlit.app/)**
 
 ## 📦 Dataset
 **Twitter US Airline Sentiment** (originally from CrowdFlower / Figure Eight), taken from Kaggle:
